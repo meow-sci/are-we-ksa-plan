@@ -11,11 +11,13 @@ page.on('console', (m) => {
   if (m.type() === 'error') errors.push(m.text())
 })
 const origin = 'http://localhost:4321'
+const base = new URL(process.env.PAGES_URL ?? origin).pathname.replace(/\/$/, '')
 await page.route('**/*', (route) => {
   const url = new URL(route.request().url())
-  if (url.origin !== origin || !(url.pathname === '/' || /^\/_astro\/[\w.-]+$/.test(url.pathname)))
-    return route.abort()
-  return route.fulfill({ path: 'dist' + (url.pathname === '/' ? '/index.html' : url.pathname) })
+  if (url.origin !== origin || !url.pathname.startsWith(base + '/')) return route.abort()
+  const path = url.pathname.slice(base.length)
+  if (!(path === '/' || /^\/_astro\/[\w.-]+$/.test(path))) return route.abort()
+  return route.fulfill({ path: 'dist' + (path === '/' ? '/index.html' : path) })
 })
 const click = async (text) => page.getByText(text, { exact: true }).first().click()
 const status = () => page.locator('.badge').innerText()
@@ -31,7 +33,7 @@ const edit = async (text) => {
   await page.keyboard.insertText(text)
 }
 try {
-  await page.goto(origin, { waitUntil: 'networkidle' })
+  await page.goto(origin + base + '/', { waitUntil: 'networkidle' })
   assert.equal(await status(), 'Feasible')
   await click('Research levels')
   await page.getByLabel('Mobility tier 0').click()

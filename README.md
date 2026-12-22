@@ -17,6 +17,10 @@ npm run preview
 
 Dev and preview both use loopback. Stop one before starting the other. Serve the generated `dist/` at the site root over HTTP. Astro renders the committed catalog at build time. React hydrates it for local simulation, with Monaco and its workers loaded on demand. No external schema requests, backend, account or game installation are needed. The browser test uses installed Chrome via Playwright Core. Set `BROWSER_CHANNEL=msedge` to use Edge.
 
+## GitHub Pages
+
+[Open the published planner](https://meow.science.fail/are-we-ksa-plan/). Pushes to `main` run the model tests, build Astro at the Pages project path, run the Chrome checks there and deploy only `dist/`. The workflow also supports manual runs from GitHub Actions. To reproduce the deployment locally, set `PAGES_URL=https://meow.science.fail/are-we-ksa-plan/` in the environment for both the build and browser test. Leave it unset for the normal local root.
+
 ## Try a design review
 
 1. Start with **Lunar Rover** in Solar System and Lunar program. Expand the flight plan to see how each burn pays for each leg. Add 1,000 kg of cargo under Rocket design, inspect the shortfall and reset.
