@@ -1,0 +1,22 @@
+---
+import '@fontsource-variable/inter'
+import '@fontsource/ibm-plex-mono/500.css'
+import App from '../ui/App'
+import '../ui/style.css'
+import systems from '../../data/systems.yaml?raw'
+import missions from '../../data/missions.yaml?raw'
+import vehicles from '../../data/vehicles.yaml?raw'
+import features from '../../data/features.yaml?raw'
+import research from '../../data/research.yaml?raw'
+import parts from '../../data/parts.yaml?raw'
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#0b1017"/>
+  <title>Are We KSA? · Mission planner</title>
+</head>
+<body><App client:load defaults={{systems,missions,vehicles,features,research,parts}}/></body>
+</html>

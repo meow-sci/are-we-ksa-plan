@@ -1,0 +1,33 @@
+# Illustrative balance values, not a dump of KSA assets. All masses are in kg.
+- { id: kestrel, name: Kestrel, kind: engine, origin: core, dryKg: 550, unlock: engines.1, mix: { kerosene: 1, oxygen: 2.5 }, vacuumKn: 880, seaIsp: 282, vacuumIsp: 315 }
+- { id: sparrow, name: Sparrow, kind: engine, origin: asset, dryKg: 140, unlock: engines.1, mix: { kerosene: 1, oxygen: 2.5 }, vacuumKn: 100, seaIsp: 240, vacuumIsp: 345 }
+- { id: titan, name: Titan, kind: engine, origin: asset, dryKg: 1450, unlock: engines.2, mix: { kerosene: 1, oxygen: 2.5 }, vacuumKn: 2350, seaIsp: 296, vacuumIsp: 332 }
+- { id: nova, name: Nova, kind: engine, origin: asset, dryKg: 270, unlock: engines.2, mix: { hydrogen: 1, oxygen: 6 }, vacuumKn: 235, seaIsp: 300, vacuumIsp: 451 }
+- { id: pulse, name: Pulse, kind: engine, origin: mod, dryKg: 55, unlock: engines.2, mix: { monoprop: 1 }, vacuumKn: 28, seaIsp: 218, vacuumIsp: 248 }
+- { id: atlas, name: Atlas, kind: engine, origin: asset, dryKg: 1700, unlock: engines.3, mix: { hydrogen: 1, oxygen: 6 }, vacuumKn: 2500, seaIsp: 370, vacuumIsp: 455 }
+- { id: ft7, name: FT-7, kind: tank, origin: core, dryKg: 500, unlock: tanks.1, loadKg: { kerosene: 2000, oxygen: 5000 } }
+- { id: ft35, name: FT-35, kind: tank, origin: core, dryKg: 2300, unlock: tanks.1, loadKg: { kerosene: 10000, oxygen: 25000 } }
+- { id: ft105, name: FT-105, kind: tank, origin: asset, dryKg: 5500, unlock: tanks.2, loadKg: { kerosene: 30000, oxygen: 75000 } }
+- { id: h14, name: Cryo-14, kind: tank, origin: asset, dryKg: 1400, unlock: tanks.2, loadKg: { hydrogen: 2000, oxygen: 12000 } }
+- { id: h35, name: Cryo-35, kind: tank, origin: asset, dryKg: 3000, unlock: tanks.2, loadKg: { hydrogen: 5000, oxygen: 30000 } }
+- { id: mono, name: MP-2, kind: tank, origin: asset, dryKg: 145, unlock: tanks.2, loadKg: { monoprop: 2000 } }
+- { id: h84, name: Cryo-84, kind: tank, origin: asset, dryKg: 5600, unlock: tanks.3, loadKg: { hydrogen: 12000, oxygen: 72000 } }
+- { id: core, name: Guidance unit, kind: hardware, role: guidance, origin: core, dryKg: 65, unlock: electrics.1 }
+- { id: whip, name: Whip antenna, kind: antenna, origin: core, feature: comms, dryKg: 10, unlock: electrics.1, rangeKm: 50000, mbps: 0.5 }
+- { id: dish, name: Relay dish, kind: antenna, origin: core, feature: comms, dryKg: 35, unlock: electrics.2, rangeKm: 500000, mbps: 4 }
+- { id: array, name: Deep space array, kind: antenna, origin: asset, feature: comms, dryKg: 95, unlock: electrics.3, rangeKm: 4000000000, mbps: 8 }
+- { id: shield, name: Split fairing, kind: hardware, role: fairing, origin: mod, feature: fairings, dryKg: 135, unlock: structures.1 }
+- { id: legs, name: Landing leg, kind: hardware, role: leg, origin: asset, feature: landing, dryKg: 22, unlock: structures.2 }
+- { id: release, name: Payload cradle, kind: hardware, role: cradle, origin: mod, feature: deployment, dryKg: 100, unlock: structures.2 }
+- { id: clamp, name: Pad clamp, kind: hardware, role: clamp, origin: mod, feature: clamps, dryKg: 0, unlock: structures.2 }
+- { id: legs2, name: Alloy leg, kind: hardware, role: leg, origin: asset, feature: landing, dryKg: 12, unlock: structures.3 }
+- { id: temp, name: Thermal probe, kind: instrument, role: temperature, origin: mod, feature: science, dryKg: 5, unlock: science.1, dataMb: 8 }
+- { id: disk, name: Data drive, kind: drive, origin: mod, feature: science, dryKg: 8, unlock: science.1, capacityMb: 32 }
+- { id: scan, name: Terrain imager, kind: instrument, role: imaging, origin: mod, feature: science, dryKg: 30, unlock: science.2, dataMb: 256 }
+- { id: ssd, name: Solid state drive, kind: drive, origin: mod, feature: science, dryKg: 12, unlock: science.2, capacityMb: 512 }
+- { id: drill, name: Core drill, kind: instrument, role: drill, origin: mod, feature: sampling, dryKg: 120, unlock: science.3, dataMb: 480 }
+- { id: wheel, name: Scout wheel, kind: hardware, role: wheel, origin: mod, feature: rovers, dryKg: 12, unlock: mobility.1 }
+- { id: spring, name: Coil suspension, kind: hardware, role: suspension, origin: mod, feature: rovers, dryKg: 8, unlock: mobility.1 }
+- { id: motor, name: Hub motor, kind: hardware, role: motor, origin: mod, feature: rovers, dryKg: 9, unlock: mobility.1 }
+- { id: tread, name: Sand tread, kind: hardware, role: tread, origin: mod, feature: rovers, dryKg: 18, unlock: mobility.2 }
+- { id: crawler, name: Ice cleat, kind: hardware, role: cleat, origin: mod, feature: rovers, dryKg: 14, unlock: mobility.3 }

@@ -1,0 +1,32 @@
+# Stage mass includes plumbing and attachment allowances in the part dry masses.
+- id: dart
+  name: Dart
+  stages:
+    - { engine: kestrel, engines: 1, tank: ft35, tanks: 1 }
+- id: swift
+  name: Swift
+  stages:
+    - { engine: kestrel, engines: 2, tank: ft35, tanks: 2 }
+    - { engine: sparrow, engines: 1, tank: ft7, tanks: 1 }
+  boosters: { count: 2, engine: kestrel, engines: 1, tank: ft7, tanks: 1 }
+- id: pioneer
+  name: Pioneer
+  stages:
+    - { engine: titan, engines: 2, tank: ft105, tanks: 2 }
+    - { engine: nova, engines: 2, tank: h35, tanks: 1 }
+    - { engine: nova, engines: 1, tank: h14, tanks: 1 }
+  boosters: { count: 2, engine: kestrel, engines: 1, tank: ft35, tanks: 1 }
+- id: voyager
+  name: Voyager
+  stages:
+    - { engine: atlas, engines: 3, tank: h84, tanks: 3 }
+    - { engine: nova, engines: 3, tank: h35, tanks: 1 }
+    - { engine: nova, engines: 1, tank: h14, tanks: 1 }
+  boosters: { count: 4, engine: kestrel, engines: 1, tank: ft35, tanks: 1 }
+- id: compass
+  name: Compass
+  stages:
+    - { engine: titan, engines: 2, tank: ft105, tanks: 2 }
+    - { engine: nova, engines: 3, tank: h35, tanks: 2 }
+    - { engine: pulse, engines: 1, tank: mono, tanks: 2 }
+  boosters: { count: 2, engine: kestrel, engines: 1, tank: ft35, tanks: 1 }

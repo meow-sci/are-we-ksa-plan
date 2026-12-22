@@ -1,0 +1,118 @@
+# Body IDs resolve in the selected system. Altitudes are unscaled km.
+- id: first-flight
+  name: First Flight
+  targetId: Earth
+  art: earth
+  description: Cross the Kármán line and return a telemetry packet.
+  reward: 25
+  requires: [flight, comms]
+  cargoKg: 100
+  equipment: { guidance: 1, antenna: 1 }
+  profile: suborbital
+  parkingKm: 120
+  targetKm: 120
+  vehicles: [dart, swift]
+- id: low-orbit
+  name: Orbital Insertion
+  targetId: Earth
+  art: earth
+  description: Establish a stable low Earth orbit and transmit a temperature reading.
+  reward: 50
+  requires: [flight, comms, science]
+  cargoKg: 150
+  equipment: { guidance: 1, temperature: 1, drive: 1, antenna: 1 }
+  profile: orbit
+  parkingKm: 200
+  targetKm: 200
+  vehicles: [swift, pioneer]
+- id: lunar-flyby
+  name: Lunar Flyby
+  targetId: Luna
+  art: moon
+  description: Sweep past the Moon and return close-range telemetry to Earth.
+  reward: 80
+  requires: [flight, comms, fairings]
+  cargoKg: 180
+  equipment: { guidance: 1, fairing: 1, antenna: 1 }
+  profile: flyby
+  parkingKm: 200
+  targetKm: 100
+  vehicles: [swift, pioneer]
+- id: moon-orbit
+  name: Lunar Survey
+  targetId: Luna
+  art: moon
+  description: Map the lunar surface from a polar orbit and transmit survey imagery.
+  reward: 100
+  requires: [flight, comms, science, fairings]
+  cargoKg: 350
+  equipment: { guidance: 1, imaging: 1, drive: 1, antenna: 1, fairing: 1 }
+  profile: orbit
+  parkingKm: 200
+  targetKm: 100
+  vehicles: [pioneer]
+- id: lunar-rover
+  name: Lunar Rover
+  targetId: Luna
+  art: moon
+  description: Land a rover on the Moon, capture surface imagery and transmit the data back to Earth.
+  reward: 150
+  requires: [flight, clamps, comms, science, rovers, landing, fairings, deployment]
+  cargoKg: 550
+  equipment: { guidance: 1, clamp: 2, fairing: 1, leg: 4, cradle: 1, wheel: 4, suspension: 4, motor: 4, imaging: 1, drive: 1, antenna: 1 }
+  profile: land
+  parkingKm: 200
+  targetKm: 100
+  vehicles: [compass, pioneer, voyager]
+- id: mars-orbit
+  name: Mars Recon
+  targetId: Mars
+  art: mars
+  description: Insert a mapping satellite into Mars orbit and relay its images.
+  reward: 180
+  requires: [flight, comms, science, fairings]
+  cargoKg: 650
+  equipment: { guidance: 1, fairing: 1, antenna: 1, imaging: 1, drive: 1 }
+  profile: orbit
+  parkingKm: 200
+  targetKm: 300
+  vehicles: [pioneer, voyager]
+- id: mars-rover
+  name: Red Frontier
+  targetId: Mars
+  art: mars
+  description: Deploy a tracked science rover and analyze a Martian core sample.
+  reward: 260
+  requires: [flight, clamps, comms, science, rovers, landing, fairings, deployment, sampling]
+  cargoKg: 850
+  equipment: { guidance: 1, clamp: 2, fairing: 1, leg: 4, cradle: 1, tread: 2, motor: 2, suspension: 4, drill: 1, drive: 1, antenna: 1 }
+  profile: land
+  parkingKm: 200
+  targetKm: 300
+  vehicles: [pioneer, voyager]
+- id: jovian
+  name: Jupiter Flyby
+  targetId: Jupiter
+  art: jupiter
+  description: Measure the thermal environment above Jupiter’s cloud bands.
+  reward: 300
+  requires: [flight, comms, science, fairings]
+  cargoKg: 500
+  equipment: { guidance: 1, fairing: 1, temperature: 1, drive: 1, antenna: 1 }
+  profile: flyby
+  parkingKm: 200
+  targetKm: 80000
+  vehicles: [pioneer, voyager]
+- id: rings
+  name: Ring Explorer
+  targetId: Saturn
+  art: saturn
+  description: Return high-resolution images from a close pass of Saturn’s rings.
+  reward: 400
+  requires: [flight, comms, science, fairings]
+  cargoKg: 1050
+  equipment: { guidance: 1, fairing: 1, imaging: 1, drive: 1, antenna: 1 }
+  profile: flyby
+  parkingKm: 200
+  targetKm: 85000
+  vehicles: [voyager]

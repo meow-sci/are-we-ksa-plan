@@ -1,0 +1,45 @@
+# This is a proposed mod stack. "mod" assumes the polyfill is installed for this scenario.
+- id: flight
+  name: Powered flight
+  source: core
+  description: Stage engines and propellant tanks to accelerate a vehicle.
+- id: comms
+  name: Communications
+  source: core
+  unlock: electrics.1
+  description: Use the game's antenna network for a link to mission control.
+- id: science
+  name: Science collection
+  source: mod
+  unlock: science.1
+  description: Run an experiment, store its result on a drive and downlink it over comms.
+- id: fairings
+  name: Procedural fairings
+  source: mod
+  unlock: structures.1
+  description: Protect a payload through atmospheric ascent.
+- id: landing
+  name: Surface landing
+  source: mod
+  unlock: structures.2
+  description: Deploy a set of landing legs for a powered descent.
+- id: deployment
+  name: Payload deployment
+  source: mod
+  unlock: structures.2
+  description: Release a restrained rover from its carrier after touchdown.
+- id: rovers
+  name: Rover physics
+  source: mod
+  unlock: mobility.1
+  description: Model tire contact, suspension travel and drive torque.
+- id: clamps
+  name: Launch clamps
+  source: mod
+  unlock: structures.2
+  description: Hold the stack at ignition and release on stable thrust.
+- id: sampling
+  name: Sample analysis
+  source: planned
+  unlock: science.3
+  description: Drill and analyze a core sample in situ.

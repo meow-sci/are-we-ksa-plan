@@ -1,0 +1,1274 @@
+# Orbital and physical fields from Core Sol. Epoch from the JPL comments in Astronomicals.xml.
+- Id: Sol
+  DisplayName:
+    Value: Solar System
+  HomeBody: Earth
+  epochJD: 2461009.5
+  Bodies:
+    - Id: Sol
+      MeanRadius:
+        Km: 696342
+      Mass:
+        Suns: 1
+    - Id: Mercury
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Km: 57908961.53292818
+        Inclination:
+          Degrees: 7.003433958539783
+        Eccentricity:
+          Value: 0.2056462028967717
+        LongitudeOfAscendingNode:
+          Degrees: 48.29884437379905
+        ArgumentOfPeriapsis:
+          Degrees: 29.19855011314794
+        TimeAtPeriapsis:
+          Seconds: -563615.3399035392
+        DefinitionFrame: Ecliptic
+      Rotation:
+        SiderealPeriod:
+          Days: 58.6463
+        Tilt:
+          Degrees: 7.0354
+        Azimuth:
+          Degrees: 228.20282
+        InitialParentFacingLongitude:
+          Degrees: 179.685634
+        DefinitionFrame: Ecliptic
+      MeanRadius:
+        Km: 2439.7
+      Mass:
+        Yg: 330.2
+    - Id: Venus
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Km: 108208636.8510616
+        Inclination:
+          Degrees: 3.394398656865404
+        Eccentricity:
+          Value: 0.006781458454862293
+        LongitudeOfAscendingNode:
+          Degrees: 76.60714455490883
+        ArgumentOfPeriapsis:
+          Degrees: 54.81586957836043
+        TimeAtPeriapsis:
+          Seconds: -5064962.5577151648
+        DefinitionFrame: Ecliptic
+      Rotation:
+        IsRetrograde:
+          Value: true
+        SiderealPeriod:
+          Days: 243.018484
+        Tilt:
+          Degrees: 1.23901
+        Azimuth:
+          Degrees: -59.81325
+        InitialParentFacingLongitude:
+          Degrees: 223.822536
+        DefinitionFrame: Ecliptic
+      MeanRadius:
+        Km: 6051.8
+      Mass:
+        Yg: 4868.5
+      Atmosphere:
+        Physical:
+          SeaLevelPressure:
+            Bar: 92.1
+    - Id: Earth
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Km: 149539627.7103892
+        Inclination:
+          Degrees: 0.004495777668608611
+        Eccentricity:
+          Value: 0.0165744378494006
+        LongitudeOfAscendingNode:
+          Degrees: 200.1005464352027
+        ArgumentOfPeriapsis:
+          Degrees: 264.7204271842132
+        TimeAtPeriapsis:
+          Seconds: 3155415.2731954656
+      Rotation:
+        SiderealPeriod:
+          Hours: 23.9344695944
+        Tilt:
+          Degrees: 23.441522
+        Azimuth:
+          Degrees: -0.363633
+        InitialParentFacingLongitude:
+          Degrees: -118
+        DefinitionFrame: Ecliptic
+      MeanRadius:
+        Km: 6371
+      Mass:
+        Earths: 1
+      Atmosphere:
+        Physical:
+          SeaLevelPressure:
+            Atm: 1
+    - Id: Luna
+      ParentBody:
+        Ref: Earth
+      Orbit:
+        SemiMajorAxis:
+          Km: 380863.3349807188
+        Inclination:
+          Degrees: 5.027765739305488
+        Eccentricity:
+          Value: 0.06734146418596218
+        LongitudeOfAscendingNode:
+          Degrees: 343.9586928342719
+        ArgumentOfPeriapsis:
+          Degrees: 90.95632163367938
+        TimeAtPeriapsis:
+          Seconds: 442332.8562855744
+        DefinitionFrame: Ecliptic
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+        Tilt:
+          Degrees: 1.528734
+        Azimuth:
+          Degrees: -15.3758
+        InitialParentFacingLongitude:
+          Degrees: 352.990171
+        DefinitionFrame: Ecliptic
+      MeanRadius:
+        Km: 1737.1
+      Mass:
+        Lunars: 1
+    - Id: Mars
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Km: 227939944.0595953
+        Inclination:
+          Degrees: 1.847500920441235
+        Eccentricity:
+          Value: 0.0934856032556727
+        LongitudeOfAscendingNode:
+          Degrees: 49.48350995893581
+        ArgumentOfPeriapsis:
+          Degrees: 286.6279383251176
+        TimeAtPeriapsis:
+          Seconds: 10049350.4347086144
+        DefinitionFrame: Ecliptic
+      Rotation:
+        SiderealPeriod:
+          Hours: 24.622962
+        Tilt:
+          Degrees: 26.71906
+        Azimuth:
+          Degrees: 262.85549
+        InitialParentFacingLongitude:
+          Degrees: 147.640089
+        DefinitionFrame: Ecliptic
+      MeanRadius:
+        Km: 3389.5
+      Mass:
+        Yg: 641.71
+      Atmosphere:
+        Physical:
+          SeaLevelPressure:
+            Pa: 636
+    - Id: Phobos
+      ParentBody:
+        Ref: Mars
+      Orbit:
+        SemiMajorAxis:
+          Km: 9379.383282690138
+        Inclination:
+          Degrees: 27.59125810541645
+        Eccentricity:
+          Value: 0.01504527739875488
+        LongitudeOfAscendingNode:
+          Degrees: 81.503276691264
+        ArgumentOfPeriapsis:
+          Degrees: 143.4659767065662
+        TimeAtPeriapsis:
+          Seconds: 7342.3314482112
+        DefinitionFrame: Ecliptic
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+        Tilt:
+          Degrees: 27.59077
+        Azimuth:
+          Degrees: 261.50216
+        InitialParentFacingLongitude:
+          Degrees: 216.244984
+        DefinitionFrame: Ecliptic
+      MeanRadius:
+        Km: 11.267
+      Mass:
+        Eg: 10.8
+    - Id: Deimos
+      ParentBody:
+        Ref: Mars
+      Orbit:
+        SemiMajorAxis:
+          Km: 23458.39038729485
+        Inclination:
+          Degrees: 24.18396669450255
+        Eccentricity:
+          Value: 0.0001984652800573767
+        LongitudeOfAscendingNode:
+          Degrees: 81.16938156204388
+        ArgumentOfPeriapsis:
+          Degrees: 38.16862353970838
+        TimeAtPeriapsis:
+          Seconds: -53307.6243952032
+        DefinitionFrame: Ecliptic
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+        InitialParentFacingLongitude:
+          Degrees: 27.708884
+        Tilt:
+          Degrees: 24.1841
+        Azimuth:
+          Degrees: 261.16712
+        DefinitionFrame: Ecliptic
+      MeanRadius:
+        Km: 6.2
+      Mass:
+        Eg: 1.8
+    - Id: Ceres
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 2.769
+        Inclination:
+          Degrees: 10.594
+        Eccentricity:
+          Value: 0.0758
+        LongitudeOfAscendingNode:
+          Degrees: 80.3056
+        ArgumentOfPeriapsis:
+          Degrees: 73.5977
+      MeanRadius:
+        Km: 469.73
+      Mass:
+        Zg: 938.392
+    - Id: Vesta
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 2.361
+        Inclination:
+          Degrees: 7.14
+        Eccentricity:
+          Value: 0.089
+        LongitudeOfAscendingNode:
+          Degrees: 103.851
+        ArgumentOfPeriapsis:
+          Degrees: 151.198
+      MeanRadius:
+        Km: 262.7
+      Mass:
+        Zg: 259.0271
+    - Id: Pallas
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 2.773
+        Inclination:
+          Degrees: 34.837
+        Eccentricity:
+          Value: 0.231
+        LongitudeOfAscendingNode:
+          Degrees: 173.085
+        ArgumentOfPeriapsis:
+          Degrees: 310.881
+      MeanRadius:
+        Km: 265
+      Mass:
+        Zg: 204.2
+    - Id: Hygiea
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 3.139
+        Inclination:
+          Degrees: 3.842
+        Eccentricity:
+          Value: 0.113
+        LongitudeOfAscendingNode:
+          Degrees: 283.916
+        ArgumentOfPeriapsis:
+          Degrees: 312.345
+      MeanRadius:
+        Km: 215
+      Mass:
+        Zg: 87.4
+    - Id: Eros
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 1.458
+        Inclination:
+          Degrees: 10.829
+        Eccentricity:
+          Value: 0.223
+        LongitudeOfAscendingNode:
+          Degrees: 304.4
+        ArgumentOfPeriapsis:
+          Degrees: 178.8
+      MeanRadius:
+        Km: 8.42
+      Mass:
+        Eg: 6.687
+    - Id: Jupiter
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Km: 778318437.2433803
+        Inclination:
+          Degrees: 1.303590359360468
+        Eccentricity:
+          Value: 0.04832479219312407
+        LongitudeOfAscendingNode:
+          Degrees: 100.51803872114
+        ArgumentOfPeriapsis:
+          Degrees: 273.5957096173138
+        TimeAtPeriapsis:
+          Seconds: -90113548.8271415328
+        DefinitionFrame: Ecliptic
+      Rotation:
+        SiderealPeriod:
+          Hours: 9
+          Minutes: 55
+          Seconds: 29.711
+        Tilt:
+          Degrees: 2.21503
+        Azimuth:
+          Degrees: 157.81684
+        InitialParentFacingLongitude:
+          Degrees: 199.376786
+        DefinitionFrame: Ecliptic
+      MeanRadius:
+        Km: 69911
+      Mass:
+        Jupiters: 1
+      Atmosphere:
+        Physical:
+          SeaLevelPressure:
+            Bar: 1
+    - Id: Io
+      ParentBody:
+        Ref: Jupiter
+      Orbit:
+        SemiMajorAxis:
+          Km: 421700
+        Inclination:
+          Degrees: 0.036
+        Eccentricity:
+          Value: 0.0041
+        LongitudeOfAscendingNode:
+          Degrees: 355.8
+        ArgumentOfPeriapsis:
+          Degrees: 84.129
+      Rotation:
+        SiderealPeriod:
+          Days: 1
+          Hours: 18
+          Minutes: 27
+          Seconds: 21
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 1821.6
+      Mass:
+        Yg: 89.31938
+      Atmosphere:
+        Physical:
+          SeaLevelPressure:
+            Pa: 0.00015
+    - Id: Europa
+      ParentBody:
+        Ref: Jupiter
+      Orbit:
+        SemiMajorAxis:
+          Km: 671100
+        Inclination:
+          Degrees: 0.466
+        Eccentricity:
+          Value: 0.0094
+        LongitudeOfAscendingNode:
+          Degrees: 181.4
+        ArgumentOfPeriapsis:
+          Degrees: 219.106
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+        Tilt:
+          Degrees: 0.1
+      MeanRadius:
+        Km: 1560.8
+      Mass:
+        Yg: 47.9984
+    - Id: Ganymede
+      ParentBody:
+        Ref: Jupiter
+      Orbit:
+        SemiMajorAxis:
+          Km: 1070400
+        Inclination:
+          Degrees: 0.177
+        Eccentricity:
+          Value: 0.0015
+        LongitudeOfAscendingNode:
+          Degrees: 52.2
+        ArgumentOfPeriapsis:
+          Degrees: 63.552
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 2634.1
+      Mass:
+        Yg: 148.19
+      Atmosphere:
+        Physical:
+          SeaLevelPressure:
+            Pa: 2e-7
+    - Id: Callisto
+      ParentBody:
+        Ref: Jupiter
+      Orbit:
+        SemiMajorAxis:
+          Km: 1882700
+        Inclination:
+          Degrees: 0.192
+        Eccentricity:
+          Value: 0.0074
+        LongitudeOfAscendingNode:
+          Degrees: 21.6
+        ArgumentOfPeriapsis:
+          Degrees: 298.848
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 2410.3
+      Mass:
+        Yg: 107.5938
+    - Id: Amalthea
+      ParentBody:
+        Ref: Jupiter
+      Orbit:
+        SemiMajorAxis:
+          Km: 181400
+        Inclination:
+          Degrees: 0.374
+        Eccentricity:
+          Value: 0.0032
+        LongitudeOfAscendingNode:
+          Degrees: 85.1
+        ArgumentOfPeriapsis:
+          Degrees: 54.1
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 83.5
+      Mass:
+        Zg: 2.08
+    - Id: Himalia
+      ParentBody:
+        Ref: Jupiter
+      Orbit:
+        SemiMajorAxis:
+          Km: 11461000
+        Inclination:
+          Degrees: 27.5
+        Eccentricity:
+          Value: 0.162
+        LongitudeOfAscendingNode:
+          Degrees: 25.3
+        ArgumentOfPeriapsis:
+          Degrees: 187.48
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 85
+      Mass:
+        Zg: 4.2
+    - Id: Elara
+      ParentBody:
+        Ref: Jupiter
+      Orbit:
+        SemiMajorAxis:
+          Km: 11740000
+        Inclination:
+          Degrees: 26.6
+        Eccentricity:
+          Value: 0.217
+        LongitudeOfAscendingNode:
+          Degrees: 141.4
+        ArgumentOfPeriapsis:
+          Degrees: 218.02
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 43
+    - Id: Pasiphae
+      ParentBody:
+        Ref: Jupiter
+      Orbit:
+        SemiMajorAxis:
+          Km: 23509000
+        Inclination:
+          Degrees: 151.4
+        Eccentricity:
+          Value: 0.409
+        LongitudeOfAscendingNode:
+          Degrees: 45.9
+        ArgumentOfPeriapsis:
+          Degrees: 192.82
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 30
+      Mass:
+        Eg: 172
+    - Id: Sinope
+      ParentBody:
+        Ref: Jupiter
+      Orbit:
+        SemiMajorAxis:
+          Km: 23760000
+        Inclination:
+          Degrees: 158.1
+        Eccentricity:
+          Value: 0.25
+        LongitudeOfAscendingNode:
+          Degrees: 298.5
+        ArgumentOfPeriapsis:
+          Degrees: 158.42
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 19
+    - Id: Lysithea
+      ParentBody:
+        Ref: Jupiter
+      Orbit:
+        SemiMajorAxis:
+          Km: 11717000
+        Inclination:
+          Degrees: 28.3
+        Eccentricity:
+          Value: 0.11
+        LongitudeOfAscendingNode:
+          Degrees: 116.7
+        ArgumentOfPeriapsis:
+          Degrees: 91.41
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 18
+    - Id: Saturn
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Km: 1427887258.370589
+        Inclination:
+          Degrees: 2.486575364141227
+        Eccentricity:
+          Value: 0.05542239872393825
+        LongitudeOfAscendingNode:
+          Degrees: 113.560185791113
+        ArgumentOfPeriapsis:
+          Degrees: 338.3383032687136
+        TimeAtPeriapsis:
+          Seconds: 219817510.331082336
+        DefinitionFrame: Ecliptic
+      Rotation:
+        SiderealPeriod:
+          Hours: 10
+          Minutes: 39
+          Seconds: 22.4
+        Tilt:
+          Degrees: 28.0523
+        Azimuth:
+          Degrees: -10.47562
+        InitialParentFacingLongitude:
+          Degrees: 303.094944
+        DefinitionFrame: Ecliptic
+      MeanRadius:
+        Km: 58232
+      Mass:
+        Yg: 568317
+      Atmosphere:
+        Physical:
+          SeaLevelPressure:
+            Bar: 1
+    - Id: Pan
+      ParentBody:
+        Ref: Saturn
+      Orbit:
+        SemiMajorAxis:
+          Km: 133584
+        Inclination:
+          Degrees: 0.0001
+        LongitudeOfAscendingNode:
+          Degrees: 0
+        Eccentricity:
+          Value: 0
+        ArgumentOfPeriapsis:
+          Degrees: 130.822
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 13.7
+      Mass:
+        Pg: 4300
+    - Id: Mimas
+      ParentBody:
+        Ref: Saturn
+      Orbit:
+        SemiMajorAxis:
+          Km: 185539
+        Inclination:
+          Degrees: 1.6
+        Eccentricity:
+          Value: 0.0202
+        LongitudeOfAscendingNode:
+          Degrees: 342.7
+        ArgumentOfPeriapsis:
+          Degrees: 130.822
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 198.2
+      Mass:
+        Zg: 37.5094
+    - Id: Enceladus
+      ParentBody:
+        Ref: Saturn
+      Orbit:
+        SemiMajorAxis:
+          Km: 237948
+        Inclination:
+          Degrees: 0.009
+        Eccentricity:
+          Value: 0.0047
+        LongitudeOfAscendingNode:
+          Degrees: 143.7
+        ArgumentOfPeriapsis:
+          Degrees: 203.459
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 252.1
+      Mass:
+        Zg: 108.05
+    - Id: Tethys
+      ParentBody:
+        Ref: Saturn
+      Orbit:
+        SemiMajorAxis:
+          Km: 294619
+        Inclination:
+          Degrees: 1.12
+        Eccentricity:
+          Value: 0.0001
+        LongitudeOfAscendingNode:
+          Degrees: 285.3
+        ArgumentOfPeriapsis:
+          Degrees: 5.576
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 531.1
+      Mass:
+        Zg: 617.6
+    - Id: Dione
+      ParentBody:
+        Ref: Saturn
+      Orbit:
+        SemiMajorAxis:
+          Km: 377396
+        Inclination:
+          Degrees: 0.02
+        Eccentricity:
+          Value: 0.0022
+        LongitudeOfAscendingNode:
+          Degrees: 168.8
+        ArgumentOfPeriapsis:
+          Degrees: 90.771
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 561.4
+      Mass:
+        Yg: 1.09572
+    - Id: Rhea
+      ParentBody:
+        Ref: Saturn
+      Orbit:
+        SemiMajorAxis:
+          Km: 527108
+        Inclination:
+          Degrees: 0.35
+        Eccentricity:
+          Value: 0.001
+        LongitudeOfAscendingNode:
+          Degrees: 227.9
+        ArgumentOfPeriapsis:
+          Degrees: 359.856
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 763.8
+      Mass:
+        Yg: 2.309
+    - Id: Titan
+      ParentBody:
+        Ref: Saturn
+      Orbit:
+        SemiMajorAxis:
+          Km: 1221870
+        Inclination:
+          Degrees: 0.348
+        Eccentricity:
+          Value: 0.0288
+        LongitudeOfAscendingNode:
+          Degrees: 187.3
+        ArgumentOfPeriapsis:
+          Degrees: 28.06
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 2575.5
+      Mass:
+        Yg: 134.553
+      Atmosphere:
+        Physical:
+          SeaLevelPressure:
+            Bar: 1.467
+    - Id: Iapetus
+      ParentBody:
+        Ref: Saturn
+      Orbit:
+        SemiMajorAxis:
+          Km: 3560820
+        Inclination:
+          Degrees: 14.72
+        Eccentricity:
+          Value: 0.0293
+        LongitudeOfAscendingNode:
+          Degrees: 15.47
+        ArgumentOfPeriapsis:
+          Degrees: 271.608
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 734.5
+      Mass:
+        Yg: 1.8059
+    - Id: Uranus
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Km: 2884868668.009094
+        Inclination:
+          Degrees: 0.7715046771137
+        Eccentricity:
+          Value: 0.04674030784521282
+        LongitudeOfAscendingNode:
+          Degrees: 74.04163324936681
+        ArgumentOfPeriapsis:
+          Degrees: 91.30136405887312
+        TimeAtPeriapsis:
+          Seconds: 749579493.83722992
+        DefinitionFrame: Ecliptic
+      Rotation:
+        SiderealPeriod:
+          Hours: 17
+          Minutes: 14
+          Seconds: 24
+        Tilt:
+          Degrees: 82.278322
+        Azimuth:
+          Degrees: 167.646683
+        InitialParentFacingLongitude:
+          Degrees: 166.177439
+        IsRetrograde:
+          Value: true
+        DefinitionFrame: Ecliptic
+      MeanRadius:
+        Km: 25362
+      Mass:
+        Yg: 86813
+      Atmosphere:
+        Physical:
+          SeaLevelPressure:
+            Bar: 1
+    - Id: Miranda
+      ParentBody:
+        Ref: Uranus
+      Orbit:
+        SemiMajorAxis:
+          Km: 129390
+        Inclination:
+          Degrees: 4.338
+        Eccentricity:
+          Value: 0.0013
+        LongitudeOfAscendingNode:
+          Degrees: 326.438
+        ArgumentOfPeriapsis:
+          Degrees: 285.431
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 235.8
+      Mass:
+        Zg: 62.93
+    - Id: Ariel
+      ParentBody:
+        Ref: Uranus
+      Orbit:
+        SemiMajorAxis:
+          Km: 191020
+        Inclination:
+          Degrees: 0.26
+        Eccentricity:
+          Value: 0.0012
+        LongitudeOfAscendingNode:
+          Degrees: 74.392
+        ArgumentOfPeriapsis:
+          Degrees: 326.528
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 578.9
+      Mass:
+        Yg: 1.2331
+    - Id: Umbriel
+      ParentBody:
+        Ref: Uranus
+      Orbit:
+        SemiMajorAxis:
+          Km: 266300
+        Inclination:
+          Degrees: 0.128
+        Eccentricity:
+          Value: 0.0039
+        LongitudeOfAscendingNode:
+          Degrees: 170.606
+        ArgumentOfPeriapsis:
+          Degrees: 270.572
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 584.7
+      Mass:
+        Yg: 1.2885
+    - Id: Titania
+      ParentBody:
+        Ref: Uranus
+      Orbit:
+        SemiMajorAxis:
+          Km: 435910
+        Inclination:
+          Degrees: 0.34
+        Eccentricity:
+          Value: 0.0011
+        LongitudeOfAscendingNode:
+          Degrees: 314.608
+        ArgumentOfPeriapsis:
+          Degrees: 284.419
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 788.9
+      Mass:
+        Yg: 3.455
+    - Id: Oberon
+      ParentBody:
+        Ref: Uranus
+      Orbit:
+        SemiMajorAxis:
+          Km: 583520
+        Inclination:
+          Degrees: 0.058
+        Eccentricity:
+          Value: 0.0014
+        LongitudeOfAscendingNode:
+          Degrees: 79.709
+        ArgumentOfPeriapsis:
+          Degrees: 271.885
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 761.4
+      Mass:
+        Yg: 3.1104
+    - Id: Neptune
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Km: 4507242315.76114
+        Inclination:
+          Degrees: 1.76859727763164
+        Eccentricity:
+          Value: 0.01138133706260087
+        LongitudeOfAscendingNode:
+          Degrees: 131.7269095031692
+        ArgumentOfPeriapsis:
+          Degrees: 274.3220743935685
+        TimeAtPeriapsis:
+          Seconds: 642412304.1308462688
+        DefinitionFrame: Ecliptic
+      Rotation:
+        SiderealPeriod:
+          Hours: 16
+          Minutes: 6
+          Seconds: 36
+        Tilt:
+          Degrees: 28.52341
+        Azimuth:
+          Degrees: 228.99362
+        InitialParentFacingLongitude:
+          Degrees: 255.080843
+        DefinitionFrame: Ecliptic
+      MeanRadius:
+        Km: 24622
+      Mass:
+        Yg: 102409
+      Atmosphere:
+        Physical:
+          SeaLevelPressure:
+            Bar: 1
+    - Id: Triton
+      ParentBody:
+        Ref: Neptune
+      Orbit:
+        SemiMajorAxis:
+          Km: 354759
+        Inclination:
+          Degrees: 156.865
+        Eccentricity:
+          Value: 0
+        LongitudeOfAscendingNode:
+          Degrees: 131.721
+        ArgumentOfPeriapsis:
+          Degrees: 272.846
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 1353.4
+      Mass:
+        Yg: 21.389
+      Atmosphere:
+        Physical:
+          SeaLevelPressure:
+            Pa: 1.4
+    - Id: Pluto
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Km: 5923845154.796118
+        Inclination:
+          Degrees: 17.01891625997185
+        Eccentricity:
+          Value: 0.2471491415054861
+        LongitudeOfAscendingNode:
+          Degrees: 110.2120704382104
+        ArgumentOfPeriapsis:
+          Degrees: 114.9008997051256
+        TimeAtPeriapsis:
+          Seconds: -1131531650.253796608
+        DefinitionFrame: Ecliptic
+      Rotation:
+        LockedTo:
+          Ref: Charon
+        SiderealPeriod:
+          Days: 6.3872
+        Tilt:
+          Degrees: 112.82
+        Azimuth:
+          Degrees: 47.35
+        DefinitionFrame: Ecliptic
+      MeanRadius:
+        Km: 1188.3
+      Mass:
+        Yg: 13.025
+      Atmosphere:
+        Physical:
+          SeaLevelPressure:
+            Pa: 1.15
+    - Id: Charon
+      ParentBody:
+        Ref: Pluto
+      Orbit:
+        SemiMajorAxis:
+          Km: 19571
+        Inclination:
+          Degrees: 0.001
+        Eccentricity:
+          Value: 0.0022
+        LongitudeOfAscendingNode:
+          Degrees: 0
+        ArgumentOfPeriapsis:
+          Degrees: 0
+      Rotation:
+        IsTidallyLocked:
+          Value: true
+      MeanRadius:
+        Km: 606
+      Mass:
+        Yg: 1.5897
+    - Id: Eris
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 67.78
+        Inclination:
+          Degrees: 44.187
+        Eccentricity:
+          Value: 0.436
+        LongitudeOfAscendingNode:
+          Degrees: 35.951
+        ArgumentOfPeriapsis:
+          Degrees: 151.95
+      MeanRadius:
+        Km: 1163
+      Mass:
+        Yg: 16.466
+    - Id: Haumea
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 43.34
+        Inclination:
+          Degrees: 28.19
+        Eccentricity:
+          Value: 0.195
+        LongitudeOfAscendingNode:
+          Degrees: 121.77
+        ArgumentOfPeriapsis:
+          Degrees: 239.61
+      MeanRadius:
+        Km: 816
+      Mass:
+        Yg: 3.95244
+    - Id: 2026_ED138
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 43.09
+        Inclination:
+          Degrees: 24.43
+        Eccentricity:
+          Value: 0.1387
+        LongitudeOfAscendingNode:
+          Degrees: 322.61
+        ArgumentOfPeriapsis:
+          Degrees: 168.7
+      MeanRadius:
+        Km: 485
+    - Id: Sedna
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 506
+        Inclination:
+          Degrees: 11.93
+        Eccentricity:
+          Value: 0.8496
+        LongitudeOfAscendingNode:
+          Degrees: 144.248
+        ArgumentOfPeriapsis:
+          Degrees: 311.352
+      MeanRadius:
+        Km: 995
+    - Id: Oumuamua
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        Periapsis:
+          Au: 0.255916
+        Inclination:
+          Degrees: 122.5
+        Eccentricity:
+          Value: 1.20113
+        LongitudeOfAscendingNode:
+          Degrees: 24.597
+        ArgumentOfPeriapsis:
+          Degrees: 241.1
+        TimeAtPeriapsis:
+          Months: -3
+      MeanRadius:
+        Km: 0.1
+    - Id: MakemakeComet
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 45.79
+        Inclination:
+          Degrees: 28.98
+        Eccentricity:
+          Value: 0.159
+        LongitudeOfAscendingNode:
+          Degrees: 79.35
+        ArgumentOfPeriapsis:
+          Degrees: 294.88
+      MeanRadius:
+        Km: 739
+      Mass:
+        Yg: 2.69
+    - Id: HalleysComet
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 17.737
+        Inclination:
+          Degrees: 161.96
+        Eccentricity:
+          Value: 0.96658
+        LongitudeOfAscendingNode:
+          Degrees: 59.396
+        ArgumentOfPeriapsis:
+          Degrees: 112.05
+      MeanRadius:
+        Km: 11
+      Mass:
+        Pg: 220
+    - Id: LovejoyComet
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 78.68
+        Inclination:
+          Degrees: 134.2
+        Eccentricity:
+          Value: 0.99993
+        LongitudeOfAscendingNode:
+          Degrees: 326.369
+        ArgumentOfPeriapsis:
+          Degrees: 53.5092
+      MeanRadius:
+        Km: 0.5
+    - Id: HaleBoppComet
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 186
+        Inclination:
+          Degrees: 89.43
+        Eccentricity:
+          Value: 0.995
+        LongitudeOfAscendingNode:
+          Degrees: 282.47
+        ArgumentOfPeriapsis:
+          Degrees: 130.59
+      MeanRadius:
+        Km: 30
+      Mass:
+        Pg: 190
+    - Id: Borisov
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        Periapsis:
+          Au: 2.006
+        Inclination:
+          Degrees: 44.0535
+        Eccentricity:
+          Value: 3.357
+        LongitudeOfAscendingNode:
+          Degrees: 308.15
+        ArgumentOfPeriapsis:
+          Degrees: 209.1244
+        TimeAtPeriapsis:
+          Months: -1
+      MeanRadius:
+        Km: 0.5
+    - Id: 3I_ATLAS
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        Periapsis:
+          Au: 1.3746
+        Inclination:
+          Degrees: 175.1167
+        Eccentricity:
+          Value: 6.2769
+        LongitudeOfAscendingNode:
+          Degrees: 322.2722
+        ArgumentOfPeriapsis:
+          Degrees: 127.7932
+        TimeAtPeriapsis:
+          Days: 118.21095
+      MeanRadius:
+        Km: 0.5
+      Mass:
+        Tg: 44
+    - Id: ScottManleyAsteroid
+      ParentBody:
+        Ref: Sol
+      Orbit:
+        SemiMajorAxis:
+          Au: 2.9321432
+        Inclination:
+          Degrees: 1.30163
+        LongitudeOfAscendingNode:
+          Degrees: 333.8736
+        Eccentricity:
+          Value: 0.0640155
+        ArgumentOfPeriapsis:
+          Degrees: 142.13492
+      MeanRadius:
+        Km: 2.3
+- Id: Compact
+  DisplayName:
+    Value: Compact Sol
+  BasedOn: Sol
+  Scale: 0.4

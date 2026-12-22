@@ -1,0 +1,43 @@
+{
+  "name": "are-we-ksa-plan",
+  "version": "1.0.0",
+  "description": "Data-driven KSA progression and flight design sandbox",
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "tsc --noEmit && astro build",
+    "preview": "astro preview --host 127.0.0.1",
+    "plan": "tsx scripts/plan.ts",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meow-sci/are-we-ksa-plan.git"
+  },
+  "type": "module",
+  "dependencies": {
+    "@astrojs/react": "^7.1.11",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "ajv": "^8.20.0",
+    "astro": "^7.5.3",
+    "lucide-react": "^1.95.0",
+    "monaco-editor": "0.52.2",
+    "monaco-yaml": "^5.5.1",
+    "react": "^19.3.1",
+    "react-aria-components": "^1.23.0",
+    "react-dom": "^19.3.1",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "fast-xml-parser": "^5.12.1",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}

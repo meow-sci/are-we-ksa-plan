@@ -1,0 +1,47 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "KSA features",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z][a-z0-9-]*$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "source": {
+        "type": "string",
+        "enum": [
+          "core",
+          "mod",
+          "planned"
+        ]
+      },
+      "unlock": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z][a-z0-9-]*\\.[1-9][0-9]*$",
+        "description": "Branch ID and cumulative tier, e.g. science.2"
+      },
+      "description": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "source",
+      "description"
+    ],
+    "additionalProperties": false
+  },
+  "minItems": 1
+}

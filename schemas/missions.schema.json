@@ -1,0 +1,120 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "KSA missions",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z][a-z0-9-]*$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "art": {
+        "type": "string",
+        "enum": [
+          "earth",
+          "moon",
+          "mars",
+          "jupiter",
+          "saturn"
+        ]
+      },
+      "description": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "reward": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 10000000000
+      },
+      "requires": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "cargoKg": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 10000000000,
+        "description": "Payload mass excluding required equipment, in kg"
+      },
+      "equipment": {
+        "type": "object",
+        "propertyNames": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "additionalProperties": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "minProperties": 0
+      },
+      "vehicles": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "targetId": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Exact body Id in systems.yaml"
+      },
+      "profile": {
+        "enum": [
+          "suborbital",
+          "orbit",
+          "flyby",
+          "land"
+        ]
+      },
+      "parkingKm": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "description": "Parking altitude or suborbital apex (km before scaling)"
+      },
+      "targetKm": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "description": "Destination orbit or flyby altitude (km before scaling)"
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "art",
+      "description",
+      "reward",
+      "requires",
+      "cargoKg",
+      "equipment",
+      "vehicles",
+      "targetId",
+      "profile",
+      "parkingKm",
+      "targetKm"
+    ],
+    "additionalProperties": false
+  },
+  "minItems": 1
+}

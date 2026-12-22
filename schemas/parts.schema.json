@@ -1,0 +1,417 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "KSA parts",
+  "type": "array",
+  "items": {
+    "oneOf": [
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "core",
+              "mod",
+              "asset"
+            ]
+          },
+          "dryKg": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000000000,
+            "description": "Dry mass of one part (kg)"
+          },
+          "unlock": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*\\.[1-9][0-9]*$",
+            "description": "Branch ID and cumulative tier, e.g. science.2"
+          },
+          "feature": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "kind": {
+            "const": "engine"
+          },
+          "mix": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[a-z][a-z0-9-]*$"
+            },
+            "additionalProperties": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10000000000,
+              "exclusiveMinimum": 0
+            },
+            "minProperties": 1,
+            "description": "Relative propellant mass ratios"
+          },
+          "vacuumKn": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000000000,
+            "exclusiveMinimum": 0
+          },
+          "vacuumIsp": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000000000,
+            "exclusiveMinimum": 0
+          },
+          "seaIsp": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000000000,
+            "exclusiveMinimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "origin",
+          "dryKg",
+          "unlock",
+          "kind",
+          "mix",
+          "vacuumKn",
+          "vacuumIsp",
+          "seaIsp"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "core",
+              "mod",
+              "asset"
+            ]
+          },
+          "dryKg": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000000000,
+            "description": "Dry mass of one part (kg)"
+          },
+          "unlock": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*\\.[1-9][0-9]*$",
+            "description": "Branch ID and cumulative tier, e.g. science.2"
+          },
+          "feature": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "kind": {
+            "const": "tank"
+          },
+          "loadKg": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[a-z][a-z0-9-]*$"
+            },
+            "additionalProperties": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10000000000,
+              "exclusiveMinimum": 0
+            },
+            "minProperties": 1,
+            "description": "Loaded mass by propellant (kg)"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "origin",
+          "dryKg",
+          "unlock",
+          "kind",
+          "loadKg"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "core",
+              "mod",
+              "asset"
+            ]
+          },
+          "dryKg": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000000000,
+            "description": "Dry mass of one part (kg)"
+          },
+          "unlock": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*\\.[1-9][0-9]*$",
+            "description": "Branch ID and cumulative tier, e.g. science.2"
+          },
+          "feature": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "kind": {
+            "const": "hardware"
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "origin",
+          "dryKg",
+          "unlock",
+          "kind",
+          "role"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "core",
+              "mod",
+              "asset"
+            ]
+          },
+          "dryKg": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000000000,
+            "description": "Dry mass of one part (kg)"
+          },
+          "unlock": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*\\.[1-9][0-9]*$",
+            "description": "Branch ID and cumulative tier, e.g. science.2"
+          },
+          "feature": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "kind": {
+            "const": "instrument"
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "dataMb": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000000000,
+            "exclusiveMinimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "origin",
+          "dryKg",
+          "unlock",
+          "kind",
+          "role",
+          "dataMb"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "core",
+              "mod",
+              "asset"
+            ]
+          },
+          "dryKg": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000000000,
+            "description": "Dry mass of one part (kg)"
+          },
+          "unlock": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*\\.[1-9][0-9]*$",
+            "description": "Branch ID and cumulative tier, e.g. science.2"
+          },
+          "feature": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "kind": {
+            "const": "drive"
+          },
+          "capacityMb": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000000000,
+            "exclusiveMinimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "origin",
+          "dryKg",
+          "unlock",
+          "kind",
+          "capacityMb"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "core",
+              "mod",
+              "asset"
+            ]
+          },
+          "dryKg": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000000000,
+            "description": "Dry mass of one part (kg)"
+          },
+          "unlock": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*\\.[1-9][0-9]*$",
+            "description": "Branch ID and cumulative tier, e.g. science.2"
+          },
+          "feature": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "kind": {
+            "const": "antenna"
+          },
+          "rangeKm": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000000000,
+            "exclusiveMinimum": 0
+          },
+          "mbps": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000000000,
+            "exclusiveMinimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "origin",
+          "dryKg",
+          "unlock",
+          "kind",
+          "rangeKm",
+          "mbps"
+        ],
+        "additionalProperties": false
+      }
+    ]
+  },
+  "minItems": 1
+}

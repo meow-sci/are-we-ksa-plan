@@ -1,0 +1,17 @@
+# Each cost buys the next tier. Tier 0 locks the entire branch.
+branches:
+  - { id: engines, name: Engines, costs: [0, 40, 180] }
+  - { id: tanks, name: Fuel tanks, costs: [0, 30, 140] }
+  - { id: electrics, name: Electrics, costs: [0, 40, 110] }
+  - { id: structures, name: Structures, costs: [0, 50, 150] }
+  - { id: science, name: Science, costs: [0, 40, 165] }
+  - { id: mobility, name: Mobility, costs: [40, 85, 140] }
+presets:
+  - name: Lunar program
+    levels: { engines: 2, tanks: 2, electrics: 2, structures: 2, science: 2, mobility: 1 }
+  - name: New program
+    levels: { engines: 1, tanks: 1, electrics: 1, structures: 1, science: 1, mobility: 0 }
+  - name: Science II
+    levels: { engines: 1, tanks: 1, electrics: 1, structures: 1, science: 2, mobility: 1 }
+  - name: All research
+    levels: { engines: 3, tanks: 3, electrics: 3, structures: 3, science: 3, mobility: 3 }
